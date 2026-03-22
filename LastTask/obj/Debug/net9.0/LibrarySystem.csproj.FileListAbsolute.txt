@@ -1,0 +1,14 @@
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\bin\Debug\net9.0\LibrarySystem.exe
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\bin\Debug\net9.0\LibrarySystem.deps.json
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\bin\Debug\net9.0\LibrarySystem.runtimeconfig.json
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\bin\Debug\net9.0\LibrarySystem.dll
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\bin\Debug\net9.0\LibrarySystem.pdb
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\LibrarySystem.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\LibrarySystem.AssemblyInfo.cs
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\LibrarySystem.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\LibrarySystem.dll
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\refint\LibrarySystem.dll
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\LibrarySystem.pdb
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\LibrarySystem.genruntimeconfig.cache
+C:\Users\User\Documents\Asp_round 14\LastTask\LastTask\obj\Debug\net9.0\ref\LibrarySystem.dll
